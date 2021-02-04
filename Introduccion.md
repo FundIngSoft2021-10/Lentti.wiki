@@ -1,4 +1,3 @@
-Welcome to the Lentti wiki!
 
 Nombre del grupo: Ingesoft tactico
 Nombre del proyecto:
