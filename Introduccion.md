@@ -8,5 +8,5 @@ Soy estudiante de ingeniería de sistemas, actualmente cursando séptimo semestr
 Rol: 
 Responsabilidades:
 
-* Samy Felipe Cuestas Merchan \n
+* Samy Felipe Cuestas Merchan 
 Soy estudiante de ingeniería de sistemas,
