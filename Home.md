@@ -9,3 +9,15 @@ Para nosotros no solo es importante que el producto llegue a nuestros clientes s
 ![yo](https://user-images.githubusercontent.com/47308072/107437077-70b2c900-6afc-11eb-905f-17974a8c83ba.png)
 
 Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana. He programado en varios lenguajes pero los que más manejo son C++, SQL y Java. Me gusta aprender sobre nuevos lenguajes de programación y actualmente estoy realizando un curso para aprender JavaScript.
+
+### Carlos Eduardo Escobar Triana ( rol de diseñador )
+
+### David Gutierrez Alarcon ( lider de proyecto )
+
+### Camilo Hernández Guerrero
+
+### Jesús Antonio Álvarez Castaño ( rol de gerente coordinativo de requisitos operacionales )
+
+### Estefania Aristizabal Jimenez ( rol de responsable de calidad )
+
+### Samy Felipe Cuestas Merchan
