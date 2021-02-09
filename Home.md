@@ -20,4 +20,4 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 
 ### Estefania Aristizabal Jimenez ( rol de responsable de calidad )
 
-### Samy Felipe Cuestas Merchan
+### Samy Felipe Cuestas Merchan ( rol de programador )
