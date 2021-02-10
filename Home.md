@@ -16,6 +16,7 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 
 ### Camilo Hernández Guerrero (Líder del proyecto)
 ![yo](https://scontent.fbog4-1.fna.fbcdn.net/v/t1.0-9/103581451_3392130510806571_1702339606530050330_n.jpg?_nc_cat=106&ccb=3&_nc_sid=174925&_nc_ohc=mN8Zx3HGhLAAX8oKXIj&_nc_ht=scontent.fbog4-1.fna&oh=06259c4c88133d4c3f0016be1af4f458&oe=604AD7E7)
+-Fundación de Lentti 1917
 Me encuentro cursando séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana ubicada en Bogotá, Colombia. Tengo conocimiento sobre varios lenguajes de programación pero principalmente uso C++ y Java. Me interesan las áreas de inteligencia artificial y videojuegos por el impacto y alcance que pueden tener.
 
 ### Jesús Antonio Álvarez Castaño (Gerente coordinativo de requisitos operacionales)
