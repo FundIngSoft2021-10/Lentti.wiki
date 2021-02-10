@@ -15,7 +15,7 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 ### David Gutierrez Alarcon ()
 
 ### Camilo Hernández Guerrero (Líder del proyecto)
-![no ver jajaja](https://user-images.githubusercontent.com/38089758/107459916-2e51b200-6b25-11eb-8bcc-18227e902921.jpg)
+
 ***
 Me encuentro cursando séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana ubicada en Bogotá, Colombia. Tengo conocimiento sobre varios lenguajes de programación pero principalmente uso C++ y Java. Me interesan las áreas de inteligencia artificial y videojuegos por el impacto y alcance que pueden tener.
 
