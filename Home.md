@@ -23,6 +23,7 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 
 ### Samy Felipe Cuestas Merchan ( rol de programador )
 ![yo](https://cdn.forbes.com.mx/2020/11/bill-gates-640x360.jpg)
-
+![foto perfil](https://user-images.githubusercontent.com/38089758/107447973-b6788d00-6b0e-11eb-8a86-8b258237f1a3.jpg)
+***
 Soy estudiante de séptimo semestre de ingeniera de sistemas, cumpliendo mi rol como programador tengo conocimiento en diferentes lenguajes de programación como C++, java y un poco de C#. Con este último lenguaje he trabajado haciendo un videojuego ya que disfruto de estos y me gustaría aprender más sobre su desarrollo.
 
