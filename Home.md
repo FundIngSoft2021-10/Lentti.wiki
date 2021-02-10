@@ -16,6 +16,7 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 
 ### Camilo Hernández Guerrero ( secretario de los programadores )
 
+
 ### Jesús Antonio Álvarez Castaño ( rol de gerente coordinativo de requisitos operacionales )
 
 ### Estefania Aristizabal Jimenez ( rol de responsable de calidad )
