@@ -7,8 +7,9 @@ Para nosotros no solo es importante que el producto llegue a nuestros clientes s
 ## Integrantes y roles
 ### Juan Camilo Mendieta Hernández (Programador)
 ![yo](https://user-images.githubusercontent.com/47308072/107460176-9bfdde00-6b25-11eb-953f-5860a904222f.png)
-***
+
 Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana. He programado en varios lenguajes pero los que más manejo son C++, SQL y Java. Me gusta aprender sobre nuevos lenguajes de programación y actualmente estoy realizando un curso para aprender JavaScript.
+***
 
 ### Carlos Eduardo Escobar Triana (Diseñador)
 
