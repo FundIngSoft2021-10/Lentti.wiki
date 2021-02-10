@@ -15,7 +15,7 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 ### David Gutierrez Alarcon ( lider de proyecto )
 
 ### Camilo Hernández Guerrero ( secretario de los programadores )
-
+![no ver jajaja](https://user-images.githubusercontent.com/38089758/107446508-9778fb80-6b0c-11eb-89bc-3b1a856c9d6e.jpg)
 
 ### Jesús Antonio Álvarez Castaño ( rol de gerente coordinativo de requisitos operacionales )
 
