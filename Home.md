@@ -12,7 +12,10 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 
 ### Carlos Eduardo Escobar Triana (Diseñador)
 
-### David Gutierrez Alarcon ()
+### David Gutierrez Alarcon (Programador)
+
+***
+Soy de Bogota y estoy cursando séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Tengo experiencia usando C++, C, Java, C# y phyton.
 
 ### Camilo Hernández Guerrero (Líder del proyecto)
 ![yo](https://scontent.fbog4-1.fna.fbcdn.net/v/t1.0-9/103581451_3392130510806571_1702339606530050330_n.jpg?_nc_cat=106&ccb=3&_nc_sid=174925&_nc_ohc=mN8Zx3HGhLAAX8oKXIj&_nc_ht=scontent.fbog4-1.fna&oh=06259c4c88133d4c3f0016be1af4f458&oe=604AD7E7)
