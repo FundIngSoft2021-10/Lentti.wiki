@@ -21,7 +21,7 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 ***
 ### Carlos Eduardo Escobar Triana (Diseñador)
 
-### David Gutierrez Alarcon (Programador)
+### David Gutiérrez Alarcón (Programador)
 
 ***
 Soy de Bogotá y estoy cursando séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Tengo experiencia usando C++, C, Java, C# y phyton.
@@ -32,9 +32,10 @@ Me encuentro cursando séptimo semestre de ingeniería de sistemas en la Pontifi
 
 ### Jesús Antonio Álvarez Castaño (Gerente coordinativo de requisitos operacionales)
 
-### Estefanía Aristizábal Jiménez (Responsable de calidad)
+### Estefanía Aristizábal Jiménez (Inspectora de calidad)
+Soy estudiante de séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana y tengo conocimientos en lenguajes de programación como C++, C y Java. Como inspectora de calidad soy la encargada de realizar las supervisiones técnicas del proyecto, inspeccionando si los informes cumplen con la rúbrica estipulada y con las especificaciones de Lentti. Además, me encargo de verificar que las tareas estén correctamente realizadas en el software a realizar.  
 
-### Samy Felipe Cuestas Merchan (Programador)
+### Samy Felipe Cuestas Merchán (Programador)
 ![yo](https://cdn.forbes.com.mx/2020/11/bill-gates-640x360.jpg)
 ![foto perfil](https://user-images.githubusercontent.com/38089758/107447973-b6788d00-6b0e-11eb-8a86-8b258237f1a3.jpg)
 ***
