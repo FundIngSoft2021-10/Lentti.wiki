@@ -23,7 +23,7 @@ Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas 
 ### Carlos Eduardo Escobar Triana (Diseñador)
 
 ### David Gutiérrez Alarcón (Programador)
-
+![l (5)](https://user-images.githubusercontent.com/60183353/107840277-60f6e700-6d7f-11eb-841c-37516ee0c30f.png)
 ***
 Soy de Bogotá y estoy cursando séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Tengo experiencia usando C++, C, Java, C# y phyton.
 
