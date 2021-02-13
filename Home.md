@@ -49,7 +49,7 @@ Soy estudiante de séptimo semestre de ingeniería de sistemas en la Pontificia 
 ***
 Soy estudiante de séptimo semestre de ingeniera de sistemas, cumpliendo mi rol como programador tengo conocimiento en diferentes lenguajes de programación como C++, java y un poco de C#. Con este último lenguaje he trabajado haciendo un videojuego ya que disfruto de estos y me gustaría aprender más sobre su desarrollo.
 
-
+# Organigrama | Lentti
 <p align="center">
   <b></b><br>
   <br><br>
