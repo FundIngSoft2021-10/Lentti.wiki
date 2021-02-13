@@ -1,4 +1,13 @@
 Welcome to the Lentti wiki!
+
+<p align="center">
+  <b></b><br>
+  <br><br>
+  <img src="https://user-images.githubusercontent.com/60183353/107592699-9d89dd80-6bdb-11eb-80b0-2b7927e470d7.png">
+</p>
+
+# Ingesoft Táctico | Lentti
+
 ## Presentación de la empresa
 ![logo](https://user-images.githubusercontent.com/47308072/107436816-0f8af580-6afc-11eb-8ce3-061bbacdf1e4.png)
 
