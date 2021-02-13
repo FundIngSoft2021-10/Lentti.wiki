@@ -36,6 +36,7 @@ Me encuentro cursando séptimo semestre de ingeniería de sistemas en la Pontifi
 ### Jesús Antonio Álvarez Castaño (Programador)
 ![8](https://user-images.githubusercontent.com/60183353/107840201-d2826580-6d7e-11eb-8d2d-e4683fffc6a0.jpg)
 
+Soy estudiante de quinto semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana y sé manejar los lenguajes C++ Y java. Me gustan los videojuegos.
 
 ### Estefanía Aristizábal Jiménez (Inspectora de calidad)
 
