@@ -21,6 +21,7 @@ Para nosotros no solo es importante que el producto llegue a nuestros clientes s
 Soy de Bogotá y actualmente curso séptimo semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana. He programado en varios lenguajes pero los que más manejo son C++, SQL y Java. Me gusta aprender sobre nuevos lenguajes de programación y actualmente estoy realizando un curso para aprender JavaScript.
 ***
 ### Carlos Eduardo Escobar Triana (Diseñador)
+![l (6)](https://user-images.githubusercontent.com/60183353/107840326-dd89c580-6d7f-11eb-88fd-5880b2e03306.png)
 
 ### David Gutiérrez Alarcón (Programador)
 ![l (5)](https://user-images.githubusercontent.com/60183353/107840277-60f6e700-6d7f-11eb-841c-37516ee0c30f.png)
