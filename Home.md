@@ -45,7 +45,6 @@ Soy estudiante de quinto semestre de ingeniería de sistemas de la Pontificia Un
 Soy estudiante de séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana y tengo conocimientos en lenguajes de programación como C++, C y Java. Como inspectora de calidad soy la encargada de realizar las supervisiones técnicas del proyecto, inspeccionando si los informes cumplen con la rúbrica estipulada y con las especificaciones de Lentti. Además, me encargo de verificar que las tareas estén correctamente realizadas en el software a realizar.  
 
 ### Samy Felipe Cuestas Merchán (Programador)
-![yo](https://cdn.forbes.com.mx/2020/11/bill-gates-640x360.jpg)
 ![7](https://user-images.githubusercontent.com/60183353/107839036-3c970c80-6d77-11eb-9448-607f4fbee006.png)
 ***
 Soy estudiante de séptimo semestre de ingeniera de sistemas, cumpliendo mi rol como programador tengo conocimiento en diferentes lenguajes de programación como C++, java y un poco de C#. Con este último lenguaje he trabajado haciendo un videojuego ya que disfruto de estos y me gustaría aprender más sobre su desarrollo.
