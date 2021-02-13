@@ -32,7 +32,7 @@ Soy de Bogotá y estoy cursando séptimo semestre de ingeniería de sistemas en 
 
 Me encuentro cursando séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana ubicada en Bogotá, Colombia. Tengo conocimiento sobre varios lenguajes de programación pero principalmente uso C++ y Java. Me interesan las áreas de inteligencia artificial y videojuegos por el impacto y alcance que pueden tener.
 
-### Jesús Antonio Álvarez Castaño (Gerente coordinativo de requisitos operacionales)
+### Jesús Antonio Álvarez Castaño (Programador)
 
 ### Estefanía Aristizábal Jiménez (Inspectora de calidad)
 Soy estudiante de séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana y tengo conocimientos en lenguajes de programación como C++, C y Java. Como inspectora de calidad soy la encargada de realizar las supervisiones técnicas del proyecto, inspeccionando si los informes cumplen con la rúbrica estipulada y con las especificaciones de Lentti. Además, me encargo de verificar que las tareas estén correctamente realizadas en el software a realizar.  
