@@ -54,3 +54,11 @@ Soy estudiante de séptimo semestre de ingeniera de sistemas, cumpliendo mi rol 
  <img width="768" alt="Organigrama Lentti" src="https://user-images.githubusercontent.com/60183353/107840382-50933c00-6d80-11eb-9271-c2735e131c51.png">
 </p>
 
+# Modelo CANVAS | Lentti
+<p align="center">
+  <b></b><br>
+  <br><br>
+ <img width="768" alt="Modelo CANVAS" src="https://user-images.githubusercontent.com/60183353/110522493-f49da800-80de-11eb-8a39-f317143f9906.png">
+</p>
+
+
